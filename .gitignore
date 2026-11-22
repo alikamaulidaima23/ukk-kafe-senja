@@ -1,0 +1,17 @@
+
+# Konfigurasi database lokal
+/app/config/database.php
+
+# File backup database
+*.sql.gz
+/database/backups/
+
+# File log dan sementara
+*.log
+*.tmp
+*.temp
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini

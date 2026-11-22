@@ -1,0 +1,470 @@
+
+/* ===== FONT POPPINS ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== DASHBOARD ===== */
+
+.dashboard-page {
+    display: flex;
+    min-height: 100vh;
+    background: #FFFDF8;
+    color: #465747;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: #DCE7D7;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* BRAND */
+
+.sidebar-brand {
+    padding: 0 10px 25px;
+    border-bottom: 1px solid #C9BFA9;
+}
+
+.sidebar-brand h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: 5px;
+}
+
+.sidebar-brand p {
+    font-size: 10px;
+    font-weight: 300;
+    color: #657663;
+}
+
+/* USER PROFILE */
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 25px 10px;
+}
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #A8BDA0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.sidebar-user strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sidebar-user small {
+    display: block;
+    font-size: 11px;
+    color: #71806F;
+    font-weight: 400;
+}
+
+/* MENU SIDEBAR */
+
+.menu-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 10px;
+    color: #82917E;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 9px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #526650;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.sidebar-menu a:hover {
+    background: #C8D8C1;
+    color: #354A38;
+}
+
+.sidebar-menu a.active {
+    background: #FFFDF8;
+    color: #354A38;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(70, 87, 71, 0.05);
+}
+
+/* LOGOUT */
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #C9BFA9;
+    padding-top: 15px;
+}
+
+.logout-link {
+    display: block;
+    padding: 12px 15px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #9B5555;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.logout-link:hover {
+    background: #FFFDF8;
+}
+
+/* KONTEN DASHBOARD */
+
+.dashboard-content {
+    flex: 1;
+    padding: 35px 45px;
+    max-width: 1400px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.topbar p {
+    color: #879184;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.role-label {
+    background: #DCE7D7;
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* WELCOME CARD */
+
+.welcome-card {
+    background: #F1EBDD;
+    padding: 35px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+.welcome-small {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #82917E;
+}
+
+.welcome-card h2 {
+    font-size: 27px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.welcome-card p {
+    color: #71806F;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+/* RINGKASAN */
+
+.dashboard-info h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.info-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE7D7;
+    border-radius: 12px;
+    padding: 22px;
+    max-width: 280px;
+}
+
+.info-card p,
+.info-card small {
+    color: #879184;
+    font-size: 12px;
+}
+
+.info-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .dashboard-page {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar-bottom {
+        margin-top: 15px;
+    }
+
+    .dashboard-content {
+        padding: 25px 18px;
+    }
+
+    .topbar {
+        gap: 15px;
+    }
+}
+
+/* ===== HALAMAN KELOLA MENU ===== */
+
+.menu-form-card {
+    background: #FFFFFF;
+    border: 1px solid #E3EBDD;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(70, 87, 71, 0.04);
+}
+
+.menu-form-card h2,
+.menu-list-section h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.menu-form-card > p {
+    color: #879184;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.menu-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-form-card label {
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.menu-form-card input,
+.menu-form-card textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #DCE7D7;
+    border-radius: 8px;
+    background: #FFFDF8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+
+.menu-form-card input:focus,
+.menu-form-card textarea:focus {
+    outline: none;
+    border-color: #A8BDA0;
+}
+
+.menu-form-card textarea {
+    min-height: 90px;
+}
+
+.menu-form-card button {
+    align-self: flex-start;
+    margin-top: 15px;
+    background: #71896D;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.menu-form-card button:hover {
+    background: #465747;
+}
+
+/* TABEL MENU */
+
+.menu-list-section {
+    background: #FFFFFF;
+    border: 1px solid #E3EBDD;
+    border-radius: 14px;
+    padding: 28px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.menu-table th {
+    background: #DCE7D7;
+    color: #465747;
+    font-weight: 600;
+    text-align: left;
+    padding: 14px;
+}
+
+.menu-table td {
+    padding: 14px;
+    border-bottom: 1px solid #EDF1E9;
+    color: #596B57;
+}
+
+.menu-table tr:hover td {
+    background: #FFFDF8;
+}
+
+.empty-data {
+    text-align: center;
+    color: #879184 !important;
+    padding: 25px !important;
+}
+
+.message-success,
+.message-error {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.message-success {
+    background: #E6F0E2;
+    color: #465747;
+}
+
+.message-error {
+    background: #F8E8E5;
+    color: #9B5555;
+}
+
+/* ===== TOMBOL EDIT MENU ===== */
+.edit-menu-link,
+.cancel-edit-link {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #465747;
+}
+
+.edit-menu-link:hover,
+.cancel-edit-link:hover {
+    color: #71896D;
+}
+
+.cancel-edit-link {
+    margin-left: 12px;
+}
+
+
+/* ===== TOMBOL STATUS MENU ===== */
+.status-menu-button {
+    background: #DCE7D7;
+    color: #465747;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-left: 6px;
+}
+
+.status-menu-button:hover {
+    background: #A8BDA0;
+}
+
+
+/* FONT SIDEBAR PEMBELIAN STOK */
+
+.sidebar,
+.sidebar h2,
+.sidebar p,
+.sidebar nav,
+.sidebar nav a {
+    font-family: 'Poppins', sans-serif;
+}
+
+.sidebar nav a {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+.stock-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.stock-status.safe {
+    background: #DCE7D7;
+    color: #465747;
+}
+
+.stock-status.low {
+    background: #F5E4DF;
+    color: #925B50;
+}
